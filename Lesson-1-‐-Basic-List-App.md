@@ -9,6 +9,8 @@ Create an app which displays a non-persistent list of sentences.
 # What to research
 * Composable functions
 * Columns and Rows
+* Text elements
+* Buttons
 * StateObjects
 
 # Tips & Advice
